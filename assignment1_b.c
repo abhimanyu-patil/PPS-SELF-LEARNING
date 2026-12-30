@@ -1,17 +1,14 @@
-
 #include <stdio.h>
-
+/* Snippet B - Logical error fixed:
+   "marks = 40" ASSIGNS 40 to marks (always true).
+   Correct pass check is "marks >= 40" (comparison). */
 int main() {
-    int marks;
-
-    printf("Enter marks: ");
-    scanf("%d", &marks);
-
+    int marks = 35;
+    printf("Checking student result...\n");
     if (marks >= 40) {
-        printf("Pass\n");
+        printf("Student has passed!\n");
     } else {
-        printf("Fail\n");
+        printf("Student has failed.\n");
     }
-
     return 0;
 }
