@@ -1,4 +1,4 @@
-💻 Programming Through Problem Solving - Self Learning Module
+💻 Programming Through Problem Solving – Self Learning Module
 
 Welcome to my repository for the Programming Through Problem Solving (PPS) coursework!
 
@@ -13,28 +13,29 @@ This repository contains C programs covering file handling, AI-assisted debuggin
 - Course Name: Programming Through Problem Solving (PPS)
 - Branch / Department: AIML / First Year (Division F)
 - Academic Year: 2026–2027
-- GitHub: https://github.com/abhimanyu-patil/PPS-SELF-LEARNING
+- GitHub: "PPS-SELF-LEARNING" (https://github.com/abhimanyu-patil/PPS-SELF-LEARNING)
 
 ---
 
 📁 Repository Structure
 
-- "assignment1_a.c" - Syntax Error Debugging (missing semicolon and "&")
-- "assignment1_b.c" - Logical Error Debugging ("=" vs ">=")
-- "assignment1_c.c" - Infinite Loop Debugging ("count++" vs "count--")
-- "assignment2.c" - Basic File I/O (Write and Read)
-- "assignment3.c" - Multiple Student Records Handling using Loops
-- "assignment5.c" - AI-Commented Version of Assignment 3
+File Name| Description
+"assignment1_a.c"| Syntax Error Debugging
+"assignment1_b.c"| Logical Error Debugging
+"assignment1_c.c"| Infinite Loop Debugging
+"assignment2.c"| Basic File I/O (Write and Read)
+"assignment3.c"| Multiple Student Records Handling
+"assignment5.c"| AI-Commented Version of Assignment 3
 
 ---
 
 ▶️ How to Run
 
-Step 1: Compile the C program.
+Step 1: Compile the C program
 
 gcc assignment2.c -o assignment2
 
-Step 2: Run the program.
+Step 2: Run the program
 
 ./assignment2
 
@@ -50,4 +51,4 @@ Step 2: Run the program.
 
 ---
 
-Thank You!
+Thank You! 🎓
